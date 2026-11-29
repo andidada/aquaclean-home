@@ -17,7 +17,7 @@
     "c703c": "Máy hút bụi dạng gậy có dây 600W lực hút mạnh 16KPa với dây nguồn 5m cho nhà cửa, sàn, thảm và lông thú cưng",
     "qw3013": "Máy hút bụi cầm tay không dây OEM ODM 26000Pa, động cơ không chổi than, bộ lọc HEPA, máy hút dạng gậy di động cho gia đình, sàn và thảm",
     "qw3011": "Máy hút bụi dạng gậy không dây khô OEM 100W, sạc lại không dây, hộp đựng bụi 0,8 L, ống gấp gọn, bộ lọc HEPA kiểu xoáy, vệ sinh nhà cửa",
-    "gt20": "Robot hút bụi & lau nhà GT20",
+    "gt20": "V501 Robot Hút Bụi Điều hướng LDS Laser dạng đường Khăn lau xoay kép Giặt và sấy khăn lau tự động Nâng khăn lau OEM ODM",
     "v2g-sj": "Sản phẩm mới 2026 robot hút bụi 3 trong 1 quét và lau nhà, máy hút bụi khô và ướt thông minh",
     "d2-004": "Hàng mới về: robot hút bụi thông minh với lau khô & ướt, dùng được trên ô tô, công suất hút 1000-1499 Pa",
     "v9": "Robot hút bụi thông minh nhất với tự động phát hiện bụi bẩn, vệ sinh nhà hiệu quả, giặt cây lau bằng nước nóng 65℃, sấy khô 55℃, không mùi",
@@ -47,7 +47,7 @@
     "700 W · Up to 4 cups": "700 W · tối đa 4 tách",
     "400W Brushless Motor · 30kPa Suction · Wet & Dry": "Động cơ không chổi than 400W · lực hút 30kPa · khô & ướt",
     "0.8 L · 30-60 min · Brushless Motor": "0,8 L · 30-60 phút · động cơ không chổi than",
-    "LiDAR Navigation · 5000Pa Suction · App & Voice Control": "Điều hướng LiDAR · lực hút 5000Pa · điều khiển qua app & giọng nói",
+    "LiDAR Navigation · 4000Pa Suction · App & Voice Control": "Điều hướng LiDAR · lực hút 4000Pa · điều khiển qua app & giọng nói",
     "3500PA · 91-120 min · Brushless Motor": "3500PA · 91-120 phút · động cơ không chổi than",
     "150PSI · Digital Auto-Stop · Power Bank & LED": "150PSI · tự động ngắt kỹ thuật số · pin dự phòng & đèn LED",
     "90W · 1500mAh*4 · Lithium Battery": "90W · 1500mAh*4 · pin lithium"
@@ -89,7 +89,7 @@
     "HEPA Filtration · Noise ≤65dB": "Lọc HEPA · độ ồn ≤65dB",
     "Removable 2200mAh Battery · 20–65 min Runtime": "Pin tháo rời 2200mAh · thời gian chạy 20–65 phút",
     "LDS SLAM Navigation with Smart Mapping": "Điều hướng LDS SLAM với lập bản đồ thông minh",
-    "5000Pa Suction Power": "Công suất hút 5000Pa",
+    "4000Pa Suction Power": "Công suất hút 4000Pa",
     "App Control (Tuya) + Voice Control (Alexa / Google)": "Điều khiển qua app (Tuya) + điều khiển giọng nói (Alexa / Google)",
     "Auto Recharge · No-Go Zones & Virtual Walls": "Tự động sạc lại · vùng cấm & tường ảo",
     "150PSI / 10.3Bar Maximum Pressure": "Áp suất tối đa 150PSI / 10,3Bar",
@@ -99,7 +99,7 @@
   },
   "prose": {
     "gv18": "GV18 là máy hút bụi dạng gậy không dây dùng động cơ không chổi than 400W, cho lực hút 30kPa trong thân máy nhẹ, với pin tháo rời 2200mAh chạy 20–65 phút mỗi lần sạc. Máy hút được cả khô lẫn ướt với hộp đựng bụi 1,2 L và lọc HEPA, hoạt động ở mức ≤65dB và có màn hình LED cảm ứng thông minh. Có sẵn dạng OEM/ODM với màu sắc và loại phích cắm tùy chỉnh cho thị trường của bạn. Tài liệu chứng nhận đã lưu hồ sơ và có sẵn theo yêu cầu.",
-    "gt20": "GT20 là robot hút bụi và lau nhà 3 trong 1 với điều hướng LDS SLAM, lực hút 5000Pa và thời gian chạy 120–150 phút. Máy quét và lau với hộp đựng bụi 220ml và bình nước 230ml, hỗ trợ điều khiển qua app (Tuya) và điều khiển bằng giọng nói (Alexa / Google Assistant), đồng thời có lập bản đồ thông minh, vùng cấm, tường ảo, tránh vật cản và tự động sạc lại. Có thể tùy chỉnh OEM/ODM về màu sắc, điện áp và loại phích cắm. Tài liệu chứng nhận đã lưu hồ sơ.",
+    "gt20": "V501 là robot hút bụi và lau nhà 3 trong 1 với điều hướng LDS SLAM, lực hút 4000Pa và thời gian chạy 120–150 phút. Máy quét và lau với hộp đựng bụi 800ml và bình nước 230ml, hỗ trợ điều khiển qua app (Tuya) và điều khiển bằng giọng nói (Alexa / Google Assistant), đồng thời có lập bản đồ thông minh, vùng cấm, tường ảo, tránh vật cản và tự động sạc lại. Máy cũng hỗ trợ khăn lau xoay kép, giặt và sấy khăn lau tự động, cùng tính năng nâng khăn lau. Có thể tùy chỉnh OEM/ODM về màu sắc, điện áp và loại phích cắm. Tài liệu chứng nhận đã lưu hồ sơ.",
     "ymc6628": "YMC6628 là bơm lốp di động không dây với áp suất tối đa 150PSI / 10,3Bar, pin lithium polymer 11,1V (2000mAh × 3) và đồng hồ đo áp suất kỹ thuật số tự động dừng khi đạt giá trị mục tiêu. Máy còn dùng làm pin dự phòng với đèn LED khẩn cấp và theo dõi áp suất, sạc trong 2–3 giờ và chạy khoảng 25 phút mỗi lần sạc. Đạt chứng nhận CE, phù hợp cho xe nhỏ và xe máy, có tùy chỉnh màu theo OEM/ODM."
   }
 }

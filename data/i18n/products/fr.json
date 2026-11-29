@@ -17,7 +17,7 @@
     "c703c": "Aspirateur balai filaire 600 W à forte aspiration 16 kPa avec cordon d'alimentation de 5 m pour maison, sols, moquettes et poils d'animaux",
     "qw3013": "Aspirateur à main sans fil OEM ODM 26000Pa avec moteur sans balais et filtre HEPA, aspirateur balai portatif pour usage domestique, sols et moquettes",
     "qw3011": "Aspirateur balai sans fil sec OEM 100 W, rechargeable, sans câble, bac à poussière de 0,8 L, tube pliable, filtre HEPA cyclonique pour nettoyage de la maison",
-    "gt20": "Robot aspirateur laveur GT20",
+    "gt20": "V501 Aspirateur Robot avec Navigation LDS Laser Linéaire Double Serpillère Rotative Lavage et Séchage Automatiques Relevage de la Serpillère OEM ODM",
     "v2g-sj": "Nouveau produit 2026 : robot aspirateur 3 en 1 balayage et lavage, robot aspirateur intelligent sec et humide",
     "d2-004": "Nouveauté : robot aspirateur intelligent avec lavage sec et humide et usage en voiture, puissance d'aspiration 1000-1499 Pa",
     "v9": "Robot aspirateur intelligent avec détection automatique de la saleté, nettoyage efficace de la maison, lavage de la serpillière à l'eau chaude 65 ℃, séchage à 55 ℃ et sans odeur",
@@ -47,7 +47,7 @@
     "700 W · Up to 4 cups": "700 W · jusqu'à 4 tasses",
     "400W Brushless Motor · 30kPa Suction · Wet & Dry": "Moteur sans balais 400 W · aspiration 30 kPa · sec et humide",
     "0.8 L · 30-60 min · Brushless Motor": "0,8 L · 30-60 min · moteur sans balais",
-    "LiDAR Navigation · 5000Pa Suction · App & Voice Control": "Navigation LiDAR · aspiration 5000 Pa · contrôle par application et voix",
+    "LiDAR Navigation · 4000Pa Suction · App & Voice Control": "Navigation LiDAR · aspiration 4000Pa · contrôle par application et voix",
     "3500PA · 91-120 min · Brushless Motor": "3500 PA · 91-120 min · moteur sans balais",
     "150PSI · Digital Auto-Stop · Power Bank & LED": "150 PSI · arrêt automatique numérique · batterie externe et LED",
     "90W · 1500mAh*4 · Lithium Battery": "90 W · 1500 mAh*4 · batterie au lithium"
@@ -89,7 +89,7 @@
     "HEPA Filtration · Noise ≤65dB": "Filtration HEPA · bruit ≤65 dB",
     "Removable 2200mAh Battery · 20–65 min Runtime": "Batterie amovible de 2200 mAh · autonomie de 20–65 min",
     "LDS SLAM Navigation with Smart Mapping": "Navigation LDS SLAM avec cartographie intelligente",
-    "5000Pa Suction Power": "Puissance d'aspiration de 5000 Pa",
+    "4000Pa Suction Power": "Puissance d'aspiration de 4000Pa",
     "App Control (Tuya) + Voice Control (Alexa / Google)": "Contrôle par application (Tuya) + contrôle vocal (Alexa / Google)",
     "Auto Recharge · No-Go Zones & Virtual Walls": "Recharge automatique · zones interdites et murs virtuels",
     "150PSI / 10.3Bar Maximum Pressure": "Pression maximale de 150 PSI / 10,3 bar",
@@ -99,7 +99,7 @@
   },
   "prose": {
     "gv18": "Le GV18 est un aspirateur balai sans fil à moteur sans balais de 400 W qui offre une aspiration de 30 kPa dans un corps léger, avec une batterie amovible de 2200 mAh offrant 20–65 minutes d'autonomie par charge. Il aspire les saletés sèches et humides grâce à un bac à poussière de 1,2 L et une filtration HEPA, fonctionne à ≤65 dB et dispose d'un écran LED tactile intelligent. Disponible en OEM/ODM avec couleur et type de prise personnalisés pour votre marché. Les documents de certification sont archivés et disponibles sur demande.",
-    "gt20": "Le GT20 est un robot aspirateur laveur 3 en 1 doté d'une navigation LDS SLAM, d'une aspiration de 5000 Pa et d'une autonomie de 120–150 minutes. Il balaie et lave avec un bac à poussière de 220 ml et un réservoir d'eau de 230 ml, prend en charge le contrôle par application (Tuya) et le contrôle vocal (Alexa / Google Assistant), et propose une cartographie intelligente, des zones interdites et des murs virtuels, l'évitement des obstacles et la recharge automatique. Personnalisation OEM/ODM disponible pour la couleur, la tension et le type de prise. Documents de certification archivés.",
+    "gt20": "Le V501 est un robot aspirateur laveur 3 en 1 doté d'une navigation LDS SLAM, d'une aspiration de 4000Pa et d'une autonomie de 120–150 minutes. Il balaie et lave avec un bac à poussière de 800ml et un réservoir d'eau de 230 ml, prend en charge le contrôle par application (Tuya) et le contrôle vocal (Alexa / Google Assistant), et propose une cartographie intelligente, des zones interdites et des murs virtuels, l'évitement des obstacles et la recharge automatique. Il prend également en charge une double serpillère rotative, le lavage et le séchage automatiques de la serpillère ainsi que son relevage. Personnalisation OEM/ODM disponible pour la couleur, la tension et le type de prise. Documents de certification archivés.",
     "ymc6628": "Le YMC6628 est un gonfleur de pneus portatif sans fil avec une pression maximale de 150 PSI / 10,3 bar, une batterie polymère au lithium de 11,1 V (2000 mAh × 3) et un manomètre numérique qui s'arrête automatiquement à la valeur cible. Il fait aussi office de batterie externe avec éclairage LED d'urgence et surveillance de la pression ; il se charge en 2–3 heures et offre environ 25 minutes d'utilisation par charge. Certifié CE, adapté aux petites voitures et aux motos, avec personnalisation de couleur OEM/ODM disponible."
   }
 }

@@ -4,24 +4,24 @@
   {
    "id": "gt20",
    "name": {
-    "en": "GT20 Robot Vacuum & Mop",
-    "zh": "GT20 扫拖一体机器人",
-    "es": "Robot aspirador y fregasuelos GT20",
-    "ar": "روبوت تنظيف أرضيات ومسح GT20",
-    "fr": "Robot aspirateur laveur GT20",
-    "id": "Robot Penyedot Debu dan Pel GT20",
-    "ru": "Робот-пылесос с влажной уборкой GT20",
-    "th": "หุ่นยนต์ดูดฝุ่นและถูพื้น GT20",
-    "vi": "Robot hút bụi & lau nhà GT20"
+    "en": "V501 Robot Vacuum Cleaner LDS Navigation Line Laser Dual Rotating Mop Auto Mop Washing Drying Lifting OEM ODM",
+    "zh": "V501 扫地机器人 LDS 激光导航 线激光 双旋转拖布 自动洗拖烘干 拖布升降 OEM ODM",
+    "es": "V501 Robot Aspirador con Navegación LDS Láser Lineal Doble Mopa Giratoria Lavado y Secado Automáticos de la Mopa Elevación de la Mopa OEM ODM",
+    "ar": "V501 مكنسة روبوت بملاحة LDS وليزر خطي وممسحتين دوارتين وغسيل وتجفيف تلقائيين للممسحة ورفع للممسحة OEM ODM",
+    "fr": "V501 Aspirateur Robot avec Navigation LDS Laser Linéaire Double Serpillère Rotative Lavage et Séchage Automatiques Relevage de la Serpillère OEM ODM",
+    "id": "V501 Robot Penyedot Debu dengan Navigasi LDS Laser Linier Pel Ganda Berputar Pencucian dan Pengeringan Pel Otomatis Pengangkatan Pel OEM ODM",
+    "ru": "V501 Робот-пылесос, навигация LDS, линейный лазер, две вращающиеся швабры, автоматические стирка и сушка швабры, подъём швабры, OEM ODM",
+    "th": "V501 หุ่นยนต์ดูดฝุ่น การนำทาง LDS เลเซอร์แบบเส้น ผ้าถูหมุนคู่ ล้างและอบแห้งผ้าถูอัตโนมัติ ยกผ้าถู OEM ODM",
+    "vi": "V501 Robot Hút Bụi Điều hướng LDS Laser dạng đường Khăn lau xoay kép Giặt và sấy khăn lau tự động Nâng khăn lau OEM ODM"
    },
    "tagline": {
     "en": "LiDAR Navigation · 4000Pa Suction · App & Voice Control",
     "zh": "LDS 激光导航 · 4000Pa 吸力 · APP 与语音控制",
-    "es": "Navegación LiDAR · succión de 5000 Pa · control por app y voz",
+    "es": "Navegación LiDAR · succión de 4000Pa · control por app y voz",
     "ar": "ملاحة LiDAR · شفط 4000Pa · تحكم بالتطبيق والصوت",
-    "fr": "Navigation LiDAR · aspiration 5000 Pa · contrôle par application et voix",
+    "fr": "Navigation LiDAR · aspiration 4000Pa · contrôle par application et voix",
     "id": "Navigasi LiDAR · Daya Hisap 4000Pa · Kontrol Aplikasi dan Suara",
-    "ru": "Навигация LiDAR · всасывание 5000 Pa · управление через приложение и голосом",
+    "ru": "Навигация LiDAR · всасывание 4000Pa · управление через приложение и голосом",
     "th": "การนำทาง LiDAR · แรงดูด 4000Pa · ควบคุมด้วยแอปและเสียง",
     "vi": "Điều hướng LiDAR · lực hút 4000Pa · điều khiển qua app & giọng nói"
    },
@@ -63,11 +63,11 @@
      "text": {
       "en": "4000Pa Suction Power",
       "zh": "4000Pa 强吸力",
-      "es": "Potencia de succión de 5000 Pa",
+      "es": "Potencia de succión de 4000Pa",
       "ar": "قوة شفط 4000Pa",
-      "fr": "Puissance d'aspiration de 5000 Pa",
+      "fr": "Puissance d'aspiration de 4000Pa",
       "id": "Daya hisap 4000Pa",
-      "ru": "Мощность всасывания 5000 Pa",
+      "ru": "Мощность всасывания 4000Pa",
       "th": "กำลังดูด 4000Pa",
       "vi": "Công suất hút 4000Pa"
      }
@@ -99,6 +99,20 @@
       "th": "ชาร์จอัตโนมัติ · เขตห้ามเข้าและกำแพงเสมือน",
       "vi": "Tự động sạc lại · vùng cấm & tường ảo"
      }
+    },
+    {
+     "icon": "mop",
+     "text": {
+      "en": "Dual Rotating Mop · Auto Mop Washing & Drying · Mop Lifting",
+      "zh": "双旋转拖布 · 自动洗拖与烘干 · 拖布升降",
+      "ar": "ممسحتان دوارتان · غسيل وتجفيف تلقائيان · رفع الممسحة",
+      "es": "Doble mopa giratoria · Lavado y secado automáticos · Elevación de la mopa",
+      "fr": "Double serpillère rotative · Lavage et séchage automatiques · Relevage de la serpillère",
+      "id": "Pel ganda berputar · Pencucian dan pengeringan otomatis · Pengangkatan pel",
+      "ru": "Две вращающиеся швабры · Автоматические стирка и сушка · Подъём швабры",
+      "th": "ผ้าถูหมุนคู่ · ล้างและอบแห้งอัตโนมัติ · ยกผ้าถู",
+      "vi": "Khăn lau xoay kép · Giặt và sấy tự động · Nâng khăn lau"
+     }
     }
    ],
    "specs": [
@@ -115,14 +129,14 @@
       "vi": "Model"
      },
      "value": {
-      "en": "GT20",
-      "es": "GT20",
-      "ar": "GT20",
-      "fr": "GT20",
-      "id": "GT20",
-      "ru": "GT20",
-      "th": "GT20",
-      "vi": "GT20"
+      "en": "V501",
+      "es": "V501",
+      "ar": "V501",
+      "fr": "V501",
+      "id": "V501",
+      "ru": "V501",
+      "th": "V501",
+      "vi": "V501"
      }
     },
     {
@@ -607,15 +621,15 @@
     }
    ],
    "description": {
-    "en": "The GT20 is a 3-in-1 robot vacuum and mop with LDS SLAM navigation, 4000Pa suction and 120–150 minutes of runtime. It sweeps and mops with a 800ml dustbin and 230ml water tank, supports App control (Tuya) and voice control (Alexa / Google Assistant), and offers smart mapping, no-go zones and virtual walls, obstacle avoidance and auto recharge. OEM/ODM customisation available for colour, voltage and plug type. Certification documents on file.",
-    "zh": "GT20 是扫拖一体的三合一扫地机器人，采用 LDS SLAM 激光导航，吸力 4000Pa，续航 120–150 分钟。800ml 尘盒 + 230ml 水箱，支持 APP（涂鸦）与语音控制（Alexa / Google），具备智能建图、禁区与虚拟墙、越障避让、自动回充等功能。支持 OEM/ODM 定制颜色、电压与插头规格，认证资料已备案。",
-    "es": "El GT20 es un robot aspirador y fregasuelos 3 en 1 con navegación LDS SLAM, 5000 Pa de succión y 120–150 minutos de autonomía. Barre y friega con un depósito de polvo de 220 ml y un depósito de agua de 230 ml, admite control por app (Tuya) y control por voz (Alexa / Google Assistant), y ofrece cartografía inteligente, zonas prohibidas, muros virtuales, evitación de obstáculos y recarga automática. Personalización OEM/ODM disponible en color, tensión y tipo de enchufe. Documentación de certificación archivada.",
-    "ar": "GT20 هو روبوت تنظيف ومسح 3 في 1 بملاحة LDS SLAM وشفط 4000Pa وتشغيل من 120 إلى 150 دقيقة. يكنس ويمسح بصندوق غبار 800ml وخزان ماء 230ml، ويدعم التحكم بالتطبيق (Tuya) والتحكم الصوتي (Alexa / Google Assistant)، ويوفّر رسم خرائط ذكي ومناطق محظورة وجدران افتراضية وتجنّب العوائق وإعادة شحن تلقائية. يتوفر تخصيص OEM/ODM للون والجهد ونوع القابس. وثائق الشهادات محفوظة.",
-    "fr": "Le GT20 est un robot aspirateur laveur 3 en 1 doté d'une navigation LDS SLAM, d'une aspiration de 5000 Pa et d'une autonomie de 120–150 minutes. Il balaie et lave avec un bac à poussière de 220 ml et un réservoir d'eau de 230 ml, prend en charge le contrôle par application (Tuya) et le contrôle vocal (Alexa / Google Assistant), et propose une cartographie intelligente, des zones interdites et des murs virtuels, l'évitement des obstacles et la recharge automatique. Personnalisation OEM/ODM disponible pour la couleur, la tension et le type de prise. Documents de certification archivés.",
-    "id": "GT20 adalah robot penyedot debu dan pel 3 in 1 dengan navigasi LDS SLAM, daya hisap 4000Pa, dan waktu pakai 120–150 menit. Perangkat ini menyapu dan mengepel dengan wadah debu 800ml dan tangki air 230ml, mendukung kontrol aplikasi (Tuya) dan kontrol suara (Alexa / Google Assistant), serta menawarkan pemetaan cerdas, zona terlarang dan dinding virtual, penghindaran rintangan, dan pengisian ulang otomatis. Kustomisasi OEM/ODM tersedia untuk warna, tegangan, dan jenis steker. Dokumen sertifikasi terarsip.",
-    "ru": "GT20 — это робот-пылесос с влажной уборкой 3 в 1 с навигацией LDS SLAM, всасыванием 5000 Pa и временем работы 120–150 минут. Он подметает и моет пол с пылесборником 220 мл и баком для воды 230 мл, поддерживает управление через приложение (Tuya) и голосовое управление (Alexa / Google Assistant), а также предлагает умное картографирование, запретные зоны и виртуальные стены, обход препятствий и автоматическую подзарядку. Доступна персонализация OEM/ODM по цвету, напряжению и типу вилки. Документы сертификации в наличии.",
-    "th": "GT20 เป็นหุ่นยนต์ดูดฝุ่นและถูพื้นแบบ 3-in-1 นำทางด้วย LDS SLAM แรงดูด 4000Pa และใช้งานได้ 120–150 นาที กวาดและถูพื้นด้วยถังเก็บฝุ่น 800ml และถังน้ำ 230ml รองรับการควบคุมผ่านแอป (Tuya) และการควบคุมด้วยเสียง (Alexa / Google Assistant) พร้อมการทำแผนที่อัจฉริยะ เขตห้ามเข้า กำแพงเสมือน การหลบหลีกสิ่งกีดขวาง และการชาร์จอัตโนมัติ มีบริการปรับแต่ง OEM/ODM สำหรับสี แรงดันไฟฟ้า และประเภทปลั๊ก เอกสารใบรับรองถูกจัดเก็บไว้",
-    "vi": "GT20 là robot hút bụi và lau nhà 3 trong 1 với điều hướng LDS SLAM, lực hút 4000Pa và thời gian chạy 120–150 phút. Máy quét và lau với hộp đựng bụi 800ml và bình nước 230ml, hỗ trợ điều khiển qua app (Tuya) và điều khiển bằng giọng nói (Alexa / Google Assistant), đồng thời có lập bản đồ thông minh, vùng cấm, tường ảo, tránh vật cản và tự động sạc lại. Có thể tùy chỉnh OEM/ODM về màu sắc, điện áp và loại phích cắm. Tài liệu chứng nhận đã lưu hồ sơ."
+    "en": "The V501 is a 3-in-1 robot vacuum and mop with LDS SLAM navigation, 4000Pa suction and 120–150 minutes of runtime. It sweeps and mops with a 800ml dustbin and 230ml water tank, supports App control (Tuya) and voice control (Alexa / Google Assistant), and offers smart mapping, no-go zones and virtual walls, obstacle avoidance and auto recharge. Dual rotating mops, automatic mop washing and drying, and mop lifting are also supported. OEM/ODM customisation available for colour, voltage and plug type. Certification documents on file.",
+    "zh": "V501 是扫拖一体的三合一扫地机器人，采用 LDS SLAM 激光导航，吸力 4000Pa，续航 120–150 分钟。800ml 尘盒 + 230ml 水箱，支持 APP（涂鸦）与语音控制（Alexa / Google），具备智能建图、禁区与虚拟墙、越障避让、自动回充等功能。另支持双旋转拖布、自动洗拖与烘干，以及拖布升降。支持 OEM/ODM 定制颜色、电压与插头规格，认证资料已备案。",
+    "es": "El V501 es un robot aspirador y fregasuelos 3 en 1 con navegación LDS SLAM, 4000Pa de succión y 120–150 minutos de autonomía. Barre y friega con un depósito de polvo de 800ml y un depósito de agua de 230 ml, admite control por app (Tuya) y control por voz (Alexa / Google Assistant), y ofrece cartografía inteligente, zonas prohibidas, muros virtuales, evitación de obstáculos y recarga automática. También admite doble mopa giratoria, lavado y secado automáticos de la mopa y elevación de la mopa. Personalización OEM/ODM disponible en color, tensión y tipo de enchufe. Documentación de certificación archivada.",
+    "ar": "V501 هو روبوت تنظيف ومسح 3 في 1 بملاحة LDS SLAM وشفط 4000Pa وتشغيل من 120 إلى 150 دقيقة. يكنس ويمسح بصندوق غبار 800ml وخزان ماء 230ml، ويدعم التحكم بالتطبيق (Tuya) والتحكم الصوتي (Alexa / Google Assistant)، ويوفّر رسم خرائط ذكي ومناطق محظورة وجدران افتراضية وتجنّب العوائق وإعادة شحن تلقائية. كما يدعم ممسحتين دوّارتين وغسيلاً وتجفيفاً تلقائيين للممسحة ورفعاً للممسحة. يتوفر تخصيص OEM/ODM للون والجهد ونوع القابس. وثائق الشهادات محفوظة.",
+    "fr": "Le V501 est un robot aspirateur laveur 3 en 1 doté d'une navigation LDS SLAM, d'une aspiration de 4000Pa et d'une autonomie de 120–150 minutes. Il balaie et lave avec un bac à poussière de 800ml et un réservoir d'eau de 230 ml, prend en charge le contrôle par application (Tuya) et le contrôle vocal (Alexa / Google Assistant), et propose une cartographie intelligente, des zones interdites et des murs virtuels, l'évitement des obstacles et la recharge automatique. Il prend également en charge une double serpillère rotative, le lavage et le séchage automatiques de la serpillère ainsi que son relevage. Personnalisation OEM/ODM disponible pour la couleur, la tension et le type de prise. Documents de certification archivés.",
+    "id": "V501 adalah robot penyedot debu dan pel 3 in 1 dengan navigasi LDS SLAM, daya hisap 4000Pa, dan waktu pakai 120–150 menit. Perangkat ini menyapu dan mengepel dengan wadah debu 800ml dan tangki air 230ml, mendukung kontrol aplikasi (Tuya) dan kontrol suara (Alexa / Google Assistant), serta menawarkan pemetaan cerdas, zona terlarang dan dinding virtual, penghindaran rintangan, dan pengisian ulang otomatis. Perangkat ini juga mendukung pel ganda berputar, pencucian dan pengeringan pel otomatis, serta pengangkatan pel. Kustomisasi OEM/ODM tersedia untuk warna, tegangan, dan jenis steker. Dokumen sertifikasi terarsip.",
+    "ru": "V501 — это робот-пылесос с влажной уборкой 3 в 1 с навигацией LDS SLAM, всасыванием 4000Pa и временем работы 120–150 минут. Он подметает и моет пол с пылесборником 800ml и баком для воды 230 мл, поддерживает управление через приложение (Tuya) и голосовое управление (Alexa / Google Assistant), а также предлагает умное картографирование, запретные зоны и виртуальные стены, обход препятствий и автоматическую подзарядку. Также поддерживаются две вращающиеся швабры, автоматические стирка и сушка швабры и её подъём. Доступна персонализация OEM/ODM по цвету, напряжению и типу вилки. Документы сертификации в наличии.",
+    "th": "V501 เป็นหุ่นยนต์ดูดฝุ่นและถูพื้นแบบ 3-in-1 นำทางด้วย LDS SLAM แรงดูด 4000Pa และใช้งานได้ 120–150 นาที กวาดและถูพื้นด้วยถังเก็บฝุ่น 800ml และถังน้ำ 230ml รองรับการควบคุมผ่านแอป (Tuya) และการควบคุมด้วยเสียง (Alexa / Google Assistant) พร้อมการทำแผนที่อัจฉริยะ เขตห้ามเข้า กำแพงเสมือน การหลบหลีกสิ่งกีดขวาง และการชาร์จอัตโนมัติ รองรับผ้าถูแบบหมุนคู่ การล้างและอบแห้งผ้าถูอัตโนมัติ และการยกผ้าถูด้วย มีบริการปรับแต่ง OEM/ODM สำหรับสี แรงดันไฟฟ้า และประเภทปลั๊ก เอกสารใบรับรองถูกจัดเก็บไว้",
+    "vi": "V501 là robot hút bụi và lau nhà 3 trong 1 với điều hướng LDS SLAM, lực hút 4000Pa và thời gian chạy 120–150 phút. Máy quét và lau với hộp đựng bụi 800ml và bình nước 230ml, hỗ trợ điều khiển qua app (Tuya) và điều khiển bằng giọng nói (Alexa / Google Assistant), đồng thời có lập bản đồ thông minh, vùng cấm, tường ảo, tránh vật cản và tự động sạc lại. Máy cũng hỗ trợ khăn lau xoay kép, giặt và sấy khăn lau tự động, cùng tính năng nâng khăn lau. Có thể tùy chỉnh OEM/ODM về màu sắc, điện áp và loại phích cắm. Tài liệu chứng nhận đã lưu hồ sơ."
    },
    "supplier_rating": "4.81",
    "response_time": "—",

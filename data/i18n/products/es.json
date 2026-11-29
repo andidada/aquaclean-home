@@ -17,7 +17,7 @@
     "c703c": "Aspiradora escoba con cable de 600 W y succión fuerte de 16 kPa con cable de alimentación de 5 m para hogar, suelos, alfombras y pelo de mascotas",
     "qw3013": "Aspiradora de mano inalámbrica OEM ODM 26000Pa con motor sin escobillas y filtro HEPA, escoba portátil para uso doméstico, suelos y alfombras",
     "qw3011": "Aspiradora escoba inalámbrica seca OEM de 100 W, recargable y sin cable, depósito de 0,8 L, tubo plegable, filtro HEPA ciclónico para limpieza del hogar",
-    "gt20": "Robot aspirador y fregasuelos GT20",
+    "gt20": "V501 Robot Aspirador con Navegación LDS Láser Lineal Doble Mopa Giratoria Lavado y Secado Automáticos de la Mopa Elevación de la Mopa OEM ODM",
     "v2g-sj": "Robot aspirador 2026 3 en 1 que barre y friega, aspirador robótico inteligente en seco y húmedo",
     "d2-004": "Novedad: robot aspirador inteligente con fregado en seco y húmedo y uso en coche, potencia de succión 1000-1499 Pa",
     "v9": "Robot aspirador inteligente con detección automática de suciedad, limpieza eficiente del hogar, lavado de fregona con agua caliente a 65 ℃, secado a 55 ℃ y sin olores",
@@ -47,7 +47,7 @@
     "700 W · Up to 4 cups": "700 W · hasta 4 tazas",
     "400W Brushless Motor · 30kPa Suction · Wet & Dry": "Motor sin escobillas de 400 W · succión de 30 kPa · seco y húmedo",
     "0.8 L · 30-60 min · Brushless Motor": "0,8 L · 30-60 min · motor sin escobillas",
-    "LiDAR Navigation · 5000Pa Suction · App & Voice Control": "Navegación LiDAR · succión de 5000 Pa · control por app y voz",
+    "LiDAR Navigation · 4000Pa Suction · App & Voice Control": "Navegación LiDAR · succión de 4000Pa · control por app y voz",
     "3500PA · 91-120 min · Brushless Motor": "3500 PA · 91-120 min · motor sin escobillas",
     "150PSI · Digital Auto-Stop · Power Bank & LED": "150 PSI · parada automática digital · batería externa y LED",
     "90W · 1500mAh*4 · Lithium Battery": "90 W · 1500 mAh*4 · batería de litio"
@@ -89,7 +89,7 @@
     "HEPA Filtration · Noise ≤65dB": "Filtración HEPA · ruido ≤65 dB",
     "Removable 2200mAh Battery · 20–65 min Runtime": "Batería extraíble de 2200 mAh · autonomía de 20–65 min",
     "LDS SLAM Navigation with Smart Mapping": "Navegación LDS SLAM con cartografía inteligente",
-    "5000Pa Suction Power": "Potencia de succión de 5000 Pa",
+    "4000Pa Suction Power": "Potencia de succión de 4000Pa",
     "App Control (Tuya) + Voice Control (Alexa / Google)": "Control por app (Tuya) + control por voz (Alexa / Google)",
     "Auto Recharge · No-Go Zones & Virtual Walls": "Recarga automática · zonas prohibidas y muros virtuales",
     "150PSI / 10.3Bar Maximum Pressure": "Presión máxima de 150 PSI / 10,3 bar",
@@ -99,7 +99,7 @@
   },
   "prose": {
     "gv18": "El GV18 es un aspirador escoba inalámbrico con motor sin escobillas de 400 W que ofrece 30 kPa de succión en un cuerpo ligero, con una batería extraíble de 2200 mAh que proporciona 20–65 minutos de autonomía por carga. Recoge suciedad seca y húmeda con un depósito de 1,2 L y filtración HEPA, funciona a ≤65 dB e incorpora una pantalla LED táctil inteligente. Disponible en OEM/ODM con color y tipo de enchufe personalizados para su mercado. La documentación de certificación está archivada y se facilita a petición.",
-    "gt20": "El GT20 es un robot aspirador y fregasuelos 3 en 1 con navegación LDS SLAM, 5000 Pa de succión y 120–150 minutos de autonomía. Barre y friega con un depósito de polvo de 220 ml y un depósito de agua de 230 ml, admite control por app (Tuya) y control por voz (Alexa / Google Assistant), y ofrece cartografía inteligente, zonas prohibidas, muros virtuales, evitación de obstáculos y recarga automática. Personalización OEM/ODM disponible en color, tensión y tipo de enchufe. Documentación de certificación archivada.",
+    "gt20": "El V501 es un robot aspirador y fregasuelos 3 en 1 con navegación LDS SLAM, 4000Pa de succión y 120–150 minutos de autonomía. Barre y friega con un depósito de polvo de 800ml y un depósito de agua de 230 ml, admite control por app (Tuya) y control por voz (Alexa / Google Assistant), y ofrece cartografía inteligente, zonas prohibidas, muros virtuales, evitación de obstáculos y recarga automática. También admite doble mopa giratoria, lavado y secado automáticos de la mopa y elevación de la mopa. Personalización OEM/ODM disponible en color, tensión y tipo de enchufe. Documentación de certificación archivada.",
     "ymc6628": "El YMC6628 es un inflador de neumáticos portátil e inalámbrico con una presión máxima de 150 PSI / 10,3 bar, una batería de polímero de litio de 11,1 V (2000 mAh × 3) y un manómetro digital que se detiene automáticamente al alcanzar el valor objetivo. También funciona como batería externa con luz LED de emergencia y monitorización de presión; se carga en 2–3 horas y ofrece unos 25 minutos de uso por carga. Certificado CE, apto para coches compactos y motocicletas, con personalización de color OEM/ODM disponible."
   }
 }
