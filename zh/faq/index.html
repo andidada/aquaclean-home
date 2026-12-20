@@ -388,6 +388,8 @@
   function renderProducts(products) {
     var grid = document.getElementById('productsGrid');
     var countEl = document.getElementById('productCount');
+    // FAQ 页无产品卡片容器，跳过渲染以避免空指针
+    if (!grid || !countEl) return;
     if (!products || products.length === 0) {
       grid.innerHTML = '<div class="empty-state"><h3>暂无产品</h3><p>请稍后再查看。</p></div>';
       countEl.textContent = '0 产品';
@@ -429,8 +431,11 @@
       .then(function(data) { renderProducts(data.products || []); })
       .catch(function(err) {
         console.error('Failed to load:', err);
-        document.getElementById('productsGrid').innerHTML = '<div class="empty-state"><h3>加载失败</h3><p>请稍后重试。</p></div>';
-        document.getElementById('productCount').textContent = 'Error';
+        var grid = document.getElementById('productsGrid');
+        var countEl = document.getElementById('productCount');
+        if (!grid || !countEl) return;
+        grid.innerHTML = '<div class="empty-state"><h3>加载失败</h3><p>请稍后重试。</p></div>';
+        countEl.textContent = 'Error';
       });
   }
 

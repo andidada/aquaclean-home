@@ -694,6 +694,8 @@
   function renderProducts(products) {
     var grid = document.getElementById('productsGrid');
     var countEl = document.getElementById('productCount');
+    // FAQ pages have no product grid/count nodes; skip rendering to avoid null deref.
+    if (!grid || !countEl) return;
 
     if (!products || products.length === 0) {
       grid.innerHTML = '<div class="empty-state"><div class="empty-state-icon">...</div><h3>No products found</h3><p>Please check back later.</p></div>';
