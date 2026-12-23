@@ -37,6 +37,8 @@
     <meta name="twitter:image" content="https://www.hkdmj.net/assets/images/products/05-window-robot.webp">
 <meta name="description" content="تصفّح منتجات روبوت تنظيف نوافذ ذكي من AquaClean. شركة تصنيع احترافية لـ OEM/ODM مع شهادات عالمية وحد أدنى للطلب 500 وحدة.">
   <link rel="stylesheet" href="/assets/css/style.css?v=20261107c">
+  <link rel="preload" as="image" href="/assets/images/products/window-cleaner-robot-yh05/card/01-main.webp?v=20261103a" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/products/window-cleaner-robot-v20/card/01-main.webp?v=20261105a" fetchpriority="high">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <style>
     /* Category Page Specific Styles */
@@ -511,7 +513,7 @@
       
       <div class="product-card">
         <div class="product-img-wrap">
-          <img src="/assets/images/products/window-cleaner-robot-yh05/01-main.webp?v=20261103a" alt="روبوت تنظيف نوافذ أوتوماتيكي 8500Pa YH05 مع 6 فتحات رش وكشف الحواف وريموت ومحرك بدون فرش" loading="lazy">
+          <img src="/assets/images/products/window-cleaner-robot-yh05/card/01-main.webp?v=20261103a" alt="روبوت تنظيف نوافذ أوتوماتيكي 8500Pa YH05 مع 6 فتحات رش وكشف الحواف وريموت ومحرك بدون فرش" loading="eager" fetchpriority="high" width="1254" height="1254">
         </div>
         <div class="product-body">
           <h3>روبوت تنظيف نوافذ أوتوماتيكي 8500Pa YH05 مع 6 فتحات رش وكشف الحواف وريموت ومحرك بدون فرش</h3>
@@ -521,7 +523,7 @@
         </div>
       </div><div class="product-card">
         <div class="product-img-wrap">
-          <img src="/assets/images/products/window-cleaner-robot-v20/01-main.webp?v=20261105a" alt="V20 فوهتا رش ماء مزدوجتان · كشف الحواف وحماية من السقوط · تشغيل بجهاز تحكم عن بعد" loading="lazy">
+          <img src="/assets/images/products/window-cleaner-robot-v20/card/01-main.webp?v=20261105a" alt="V20 فوهتا رش ماء مزدوجتان · كشف الحواف وحماية من السقوط · تشغيل بجهاز تحكم عن بعد" loading="eager" fetchpriority="high" width="1254" height="1254">
         </div>
         <div class="product-body">
           <h3>V20 فوهتا رش ماء مزدوجتان · كشف الحواف وحماية من السقوط · تشغيل بجهاز تحكم عن بعد</h3>
@@ -735,7 +737,7 @@
     products.forEach(function(p) {
       var name = t(p.name);
       var tagline = t(p.tagline);
-      var img = (p.images && p.images[0]) ? p.images[0].split('https://www.hkdmj.net').join('') : '';
+      var img = (p.images && p.images[0]) ? p.images[0].split('https://www.hkdmj.net').join('').replace(/(\/assets\/images\/products\/[^/]+)\//, '$1/card/') : '';
       var certs = p.certifications || [];
       var range = priceRange(p);
       var moqTxt = p.moq && p.moq.value ? (p.moq.value + ' ' + UI.moqUnit) : '';

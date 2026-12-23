@@ -37,6 +37,7 @@
     <meta name="twitter:image" content="/assets/images/products/21-hands-free-soap-dispenser.webp?v=20261030c">
 <meta name="description" content="Смотрите товары Автоматический дозатор мыла от AquaClean. Профессиональный производитель OEM/ODM с международными сертификатами и MOQ 500 единиц.">
   <link rel="stylesheet" href="/assets/css/style.css?v=20261107c">
+  <link rel="preload" as="image" href="/assets/images/products/hands-free-soap-dispenser-as127a/card/01.webp?v=20261030d" fetchpriority="high">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <style>
     /* Category Page Specific Styles */
@@ -495,7 +496,7 @@
       
       <div class="product-card">
         <div class="product-img-wrap">
-          <img src="/assets/images/products/hands-free-soap-dispenser-as127a/01.webp?v=20261030d" alt="Автоматический пенный дозатор мыла AS127A · настенный, с зарядкой от USB" loading="lazy" decoding="async">
+          <img src="/assets/images/products/hands-free-soap-dispenser-as127a/card/01.webp?v=20261030d" alt="Автоматический пенный дозатор мыла AS127A · настенный, с зарядкой от USB" loading="eager" decoding="async" fetchpriority="high" width="1024" height="1024">
         </div>
         <div class="product-body">
           <h3>Автоматический пенный дозатор мыла AS127A · настенный, с зарядкой от USB</h3>
@@ -714,7 +715,7 @@
     products.forEach(function(p) {
       var name = t(p.name);
       var tagline = t(p.tagline);
-      var img = (p.images && p.images[0]) ? p.images[0].split('https://www.hkdmj.net').join('') : '';
+      var img = (p.images && p.images[0]) ? p.images[0].split('https://www.hkdmj.net').join('').replace(/(\/assets\/images\/products\/[^/]+)\//, '$1/card/') : '';
       var certs = p.certifications || [];
       var range = priceRange(p);
       var moqTxt = p.moq && p.moq.value ? (p.moq.value + ' ' + UI.moqUnit) : '';

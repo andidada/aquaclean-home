@@ -39,6 +39,9 @@
 
   <meta name="description" content="浏览 手持洗地机 产品。专业OEM/ODM制造商，全球认证，最低起订量500台。">
   <link rel="stylesheet" href="/assets/css/style.css?v=20261107c">
+  <link rel="preload" as="image" href="/assets/images/products/handheld-vacuum-eg16pro/card/01.webp?v=20261029p" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/products/handheld-floor-scrubber-qs7/card/01.webp?v=20261029p" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/images/products/handheld-floor-scrubber-pzqtb/card/01.webp?v=20261104a" fetchpriority="high">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <style>
     .cat-hero { background: linear-gradient(135deg, #0F172A 0%, #1D4ED8 50%, #0F172A 100%); color: #fff; padding: 80px 24px 60px; position: relative; overflow: hidden; }
@@ -232,7 +235,7 @@
       
                                     <div class="product-card">
         <div class="product-img-wrap">
-          <img src="/assets/images/products/handheld-vacuum-eg16pro/01.webp?v=20261029p" alt="EG16Pro 无线干湿两用洗地机 · 五合一清洁系统" loading="lazy">
+          <img src="/assets/images/products/handheld-vacuum-eg16pro/card/01.webp?v=20261029p" alt="EG16Pro 无线干湿两用洗地机 · 五合一清洁系统" loading="eager" fetchpriority="high" width="1024" height="1024">
         </div>
         <div class="product-body">
           <h3>EG16Pro 无线干湿两用洗地机 · 五合一清洁系统</h3>
@@ -244,7 +247,7 @@
       </div>
       <div class="product-card">
         <div class="product-img-wrap">
-          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-qs7/01.webp" alt="RedKey QS7 无线干湿两用洗地机 · 多表面自清洁地板清洁机" loading="lazy">
+          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-qs7/card/01.webp" alt="RedKey QS7 无线干湿两用洗地机 · 多表面自清洁地板清洁机" loading="eager" fetchpriority="high">
         </div>
         <div class="product-body">
           <h3>RedKey QS7 无线干湿两用洗地机 · 多表面自清洁地板清洁机</h3>
@@ -257,7 +260,7 @@
 
 <div class="product-card">
         <div class="product-img-wrap">
-          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-pzqtb/01.webp" alt="Taiys PZQTB 1500W 蒸汽拖把 · 35g/min 高温蒸汽清洁机" loading="lazy">
+          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-pzqtb/card/01.webp" alt="Taiys PZQTB 1500W 蒸汽拖把 · 35g/min 高温蒸汽清洁机" loading="eager" fetchpriority="high">
         </div>
         <div class="product-body">
           <h3>Taiys PZQTB 1500W 蒸汽拖把 · 35g/min 高温蒸汽清洁机</h3>
@@ -270,7 +273,7 @@
 
 <div class="product-card">
         <div class="product-img-wrap">
-          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-mrxc08a/01.webp" alt="MR-XC-08/A 智能手持无线吸尘器 · 干湿两用地板清洁机" loading="lazy">
+          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-mrxc08a/card/01.webp" alt="MR-XC-08/A 智能手持无线吸尘器 · 干湿两用地板清洁机" loading="lazy" decoding="async" fetchpriority="low">
         </div>
         <div class="product-body">
           <h3>MR-XC-08/A 智能手持无线吸尘器 · 干湿两用地板清洁机</h3>
@@ -283,7 +286,7 @@
 
 <div class="product-card">
         <div class="product-img-wrap">
-          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-pf203b/01.webp" alt="PF203B 无线干湿两用吸尘器 · 15KPa 自清洁洗地机" loading="lazy">
+          <img src="https://www.hkdmj.net/assets/images/products/handheld-floor-scrubber-pf203b/card/01.webp" alt="PF203B 无线干湿两用吸尘器 · 15KPa 自清洁洗地机" loading="lazy" decoding="async" fetchpriority="low">
         </div>
         <div class="product-body">
           <h3>PF203B 无线干湿两用吸尘器 · 15KPa 自清洁洗地机</h3>
@@ -491,7 +494,7 @@
     products.forEach(function(p) {
       var name = t(p.name);
       var tagline = t(p.tagline);
-      var img = (p.images && p.images[0]) ? p.images[0].split('https://www.hkdmj.net').join('') : '';
+      var img = (p.images && p.images[0]) ? p.images[0].split('https://www.hkdmj.net').join('').replace(/(\/assets\/images\/products\/[^/]+)\//, '$1/card/') : '';
       var certs = p.certifications || [];
       var range = priceRange(p);
       var moqTxt = p.moq && p.moq.value ? (p.moq.value + ' ' + UI.moqUnit) : '';
